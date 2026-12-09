@@ -1,157 +1,198 @@
 [
   {
-    "stock_code": "8046",
-    "stock_name": "南亞電路板",
-    "etf_count": 1,
-    "value": 316500000.0,
+    "stock_code": "3529",
+    "stock_name": "力旺電子",
+    "etf_count": 3,
+    "value": 1348795000.0,
     "etf_list": [
-      "00985A"
+      "00406A",
+      "00991A",
+      "00995A"
     ]
   },
   {
-    "stock_code": "3081",
-    "stock_name": "聯亞光電工業",
-    "etf_count": 1,
-    "value": 287455000.0,
-    "etf_list": [
-      "00985A"
-    ]
-  },
-  {
-    "stock_code": "2383",
-    "stock_name": "台光電",
+    "stock_code": "3443",
+    "stock_name": "創意電子",
     "etf_count": 2,
-    "value": 268200000.0,
+    "value": 1104675000.0,
     "etf_list": [
-      "00988A",
-      "00992A"
+      "00406A",
+      "00999A"
     ]
   },
   {
-    "stock_code": "3189",
-    "stock_name": "景碩科技",
-    "etf_count": 1,
-    "value": 209451000.0,
+    "stock_code": "5274",
+    "stock_name": "信驊科技",
+    "etf_count": 2,
+    "value": 983410000.0,
     "etf_list": [
-      "00985A"
+      "00404A",
+      "00406A"
     ]
   },
   {
-    "stock_code": "6442",
-    "stock_name": "光紅建聖",
+    "stock_code": "3711",
+    "stock_name": "日月光投資控股",
     "etf_count": 1,
-    "value": 159445000.0,
+    "value": 790500000.0,
     "etf_list": [
-      "00985A"
+      "00406A"
     ]
   },
   {
-    "stock_code": "6488",
-    "stock_name": "環球晶圓",
+    "stock_code": "7769",
+    "stock_name": "鴻勁",
     "etf_count": 1,
-    "value": 148707000.0,
+    "value": 627900000.0,
     "etf_list": [
-      "00985A"
+      "00406A"
     ]
   },
   {
-    "stock_code": "8099",
-    "stock_name": "大世科",
-    "etf_count": 1,
-    "value": 92494000.0,
+    "stock_code": "3443",
+    "stock_name": "創意",
+    "etf_count": 2,
+    "value": 615940000.0,
     "etf_list": [
-      "00984A"
+      "00403A",
+      "00981A"
+    ]
+  },
+  {
+    "stock_code": "2345",
+    "stock_name": "智邦",
+    "etf_count": 2,
+    "value": 604240000.0,
+    "etf_list": [
+      "00407A",
+      "00981A"
+    ]
+  },
+  {
+    "stock_code": "2345",
+    "stock_name": "智邦科技",
+    "etf_count": 1,
+    "value": 464800000.0,
+    "etf_list": [
+      "00991A"
+    ]
+  },
+  {
+    "stock_code": "3017",
+    "stock_name": "奇鋐科技",
+    "etf_count": 2,
+    "value": 463190000.0,
+    "etf_list": [
+      "00404A",
+      "00406A"
+    ]
+  },
+  {
+    "stock_code": "3008",
+    "stock_name": "大立光",
+    "etf_count": 2,
+    "value": 459030000.0,
+    "etf_list": [
+      "00400A",
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "2454",
+    "stock_name": "聯發科技",
+    "etf_count": 2,
+    "value": 382130000.0,
+    "etf_list": [
+      "00404A",
+      "00406A"
+    ]
+  },
+  {
+    "stock_code": "6223",
+    "stock_name": "旺矽科技",
+    "etf_count": 1,
+    "value": 361800000.0,
+    "etf_list": [
+      "00406A"
+    ]
+  },
+  {
+    "stock_code": "1815",
+    "stock_name": "富喬工業",
+    "etf_count": 1,
+    "value": 352000000.0,
+    "etf_list": [
+      "00406A"
     ]
   },
   {
     "stock_code": "3661",
     "stock_name": "世芯-KY",
-    "etf_count": 2,
-    "value": 75960000.0,
+    "etf_count": 3,
+    "value": 275400000.0,
     "etf_list": [
+      "00403A",
       "00407A",
-      "00996A"
+      "00415A"
     ]
   },
   {
-    "stock_code": "3081",
-    "stock_name": "聯亞",
+    "stock_code": "1326",
+    "stock_name": "台灣化學纖維",
     "etf_count": 1,
-    "value": 60200000.0,
+    "value": 247600000.0,
     "etf_list": [
-      "00416A"
-    ]
-  },
-  {
-    "stock_code": "1303",
-    "stock_name": "南亞",
-    "etf_count": 1,
-    "value": 52600000.0,
-    "etf_list": [
-      "00416A"
-    ]
-  },
-  {
-    "stock_code": "1560",
-    "stock_name": "中砂",
-    "etf_count": 1,
-    "value": 36950000.0,
-    "etf_list": [
-      "00403A"
-    ]
-  },
-  {
-    "stock_code": "3491",
-    "stock_name": "昇達科技",
-    "etf_count": 1,
-    "value": 13230000.0,
-    "etf_list": [
-      "00996A"
-    ]
-  },
-  {
-    "stock_code": "4749",
-    "stock_name": "新應材",
-    "etf_count": 1,
-    "value": 12420000.0,
-    "etf_list": [
-      "00410A"
-    ]
-  },
-  {
-    "stock_code": "2379",
-    "stock_name": "瑞昱半導體",
-    "etf_count": 1,
-    "value": 11832000.0,
-    "etf_list": [
-      "00401A"
-    ]
-  },
-  {
-    "stock_code": "6223",
-    "stock_name": "旺矽",
-    "etf_count": 1,
-    "value": 8920000.0,
-    "etf_list": [
-      "00984A"
+      "00406A"
     ]
   },
   {
     "stock_code": "1303",
     "stock_name": "南亞塑膠工業",
     "etf_count": 1,
-    "value": 4997000.0,
+    "value": 239000000.0,
     "etf_list": [
-      "00404A"
+      "00406A"
     ]
   },
   {
-    "stock_code": "6257",
-    "stock_name": "矽格股份有限公司",
+    "stock_code": "6691",
+    "stock_name": "洋基工程",
     "etf_count": 1,
-    "value": 4480000.0,
+    "value": 234110000.0,
     "etf_list": [
-      "00404A"
+      "00982A"
+    ]
+  },
+  {
+    "stock_code": "2330",
+    "stock_name": "台灣積體電路製造",
+    "etf_count": 2,
+    "value": 218360000.0,
+    "etf_list": [
+      "00404A",
+      "00406A"
+    ]
+  },
+  {
+    "stock_code": "2383",
+    "stock_name": "台光電",
+    "etf_count": 2,
+    "value": 215325000.0,
+    "etf_list": [
+      "00403A",
+      "00415A"
+    ]
+  },
+  {
+    "stock_code": "2395",
+    "stock_name": "研華",
+    "etf_count": 4,
+    "value": 209976000.0,
+    "etf_list": [
+      "00400A",
+      "00403A",
+      "00408A",
+      "00994A"
     ]
   }
 ]
