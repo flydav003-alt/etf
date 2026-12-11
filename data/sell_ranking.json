@@ -1,9 +1,37 @@
 [
   {
+    "stock_code": "2454",
+    "stock_name": "聯發科",
+    "etf_count": 1,
+    "value": -1286505000.0,
+    "etf_list": [
+      "00981A"
+    ]
+  },
+  {
+    "stock_code": "2308",
+    "stock_name": "台達電子",
+    "etf_count": 1,
+    "value": -1097250000.0,
+    "etf_list": [
+      "00991A"
+    ]
+  },
+  {
+    "stock_code": "3665",
+    "stock_name": "貿聯-KY",
+    "etf_count": 2,
+    "value": -1003065000.0,
+    "etf_list": [
+      "00403A",
+      "00991A"
+    ]
+  },
+  {
     "stock_code": "2330",
     "stock_name": "台積電",
     "etf_count": 4,
-    "value": -924180000.0,
+    "value": -945280000.0,
     "etf_list": [
       "00400A",
       "00408A",
@@ -12,10 +40,19 @@
     ]
   },
   {
-    "stock_code": "2308",
-    "stock_name": "台達電子",
+    "stock_code": "2368",
+    "stock_name": "金像電子",
     "etf_count": 1,
-    "value": -418000000.0,
+    "value": -820379000.0,
+    "etf_list": [
+      "00991A"
+    ]
+  },
+  {
+    "stock_code": "4958",
+    "stock_name": "臻鼎-KY",
+    "etf_count": 1,
+    "value": -670800000.0,
     "etf_list": [
       "00991A"
     ]
@@ -24,27 +61,48 @@
     "stock_code": "6531",
     "stock_name": "愛普*",
     "etf_count": 1,
-    "value": -410606000.0,
+    "value": -584773000.0,
     "etf_list": [
       "00982A"
     ]
   },
   {
-    "stock_code": "3665",
-    "stock_name": "貿聯-KY",
-    "etf_count": 1,
-    "value": -401800000.0,
+    "stock_code": "8046",
+    "stock_name": "南電",
+    "etf_count": 2,
+    "value": -435940000.0,
     "etf_list": [
-      "00991A"
+      "00403A",
+      "00405A"
     ]
   },
   {
-    "stock_code": "8046",
-    "stock_name": "南電",
-    "etf_count": 1,
-    "value": -307000000.0,
+    "stock_code": "1303",
+    "stock_name": "南亞",
+    "etf_count": 3,
+    "value": -384332000.0,
     "etf_list": [
-      "00405A"
+      "00400A",
+      "00408A",
+      "00994A"
+    ]
+  },
+  {
+    "stock_code": "2891",
+    "stock_name": "中信金",
+    "etf_count": 1,
+    "value": -295289100.0,
+    "etf_list": [
+      "00400A"
+    ]
+  },
+  {
+    "stock_code": "2603",
+    "stock_name": "長榮海運",
+    "etf_count": 1,
+    "value": -222910500.0,
+    "etf_list": [
+      "00985A"
     ]
   },
   {
@@ -57,19 +115,46 @@
     ]
   },
   {
-    "stock_code": "3081",
-    "stock_name": "聯亞光電工業",
+    "stock_code": "2609",
+    "stock_name": "陽明海運",
     "etf_count": 1,
-    "value": -212940000.0,
+    "value": -217338900.0,
     "etf_list": [
       "00985A"
+    ]
+  },
+  {
+    "stock_code": "2610",
+    "stock_name": "中華航空",
+    "etf_count": 1,
+    "value": -210991250.0,
+    "etf_list": [
+      "00985A"
+    ]
+  },
+  {
+    "stock_code": "1605",
+    "stock_name": "華新麗華",
+    "etf_count": 1,
+    "value": -208356000.0,
+    "etf_list": [
+      "00985A"
+    ]
+  },
+  {
+    "stock_code": "2059",
+    "stock_name": "川湖",
+    "etf_count": 1,
+    "value": -195750000.0,
+    "etf_list": [
+      "00403A"
     ]
   },
   {
     "stock_code": "6274",
     "stock_name": "台燿",
     "etf_count": 1,
-    "value": -202878000.0,
+    "value": -182682000.0,
     "etf_list": [
       "00405A"
     ]
@@ -85,12 +170,12 @@
     ]
   },
   {
-    "stock_code": "6488",
-    "stock_name": "環球晶",
+    "stock_code": "3081",
+    "stock_name": "聯亞光電工業",
     "etf_count": 1,
-    "value": -131760000.0,
+    "value": -140300000.0,
     "etf_list": [
-      "00403A"
+      "00985A"
     ]
   },
   {
@@ -100,87 +185,6 @@
     "value": -128800000.0,
     "etf_list": [
       "00400A"
-    ]
-  },
-  {
-    "stock_code": "1504",
-    "stock_name": "東元電機",
-    "etf_count": 1,
-    "value": -128225300.0,
-    "etf_list": [
-      "00985A"
-    ]
-  },
-  {
-    "stock_code": "6805",
-    "stock_name": "富世達",
-    "etf_count": 1,
-    "value": -110760000.0,
-    "etf_list": [
-      "00405A"
-    ]
-  },
-  {
-    "stock_code": "2882",
-    "stock_name": "國泰金融控股",
-    "etf_count": 1,
-    "value": -109940000.0,
-    "etf_list": [
-      "00404A"
-    ]
-  },
-  {
-    "stock_code": "3189",
-    "stock_name": "景碩",
-    "etf_count": 1,
-    "value": -95000000.0,
-    "etf_list": [
-      "00416A"
-    ]
-  },
-  {
-    "stock_code": "8210",
-    "stock_name": "勤誠",
-    "etf_count": 1,
-    "value": -90700000.0,
-    "etf_list": [
-      "00992A"
-    ]
-  },
-  {
-    "stock_code": "2609",
-    "stock_name": "陽明海運",
-    "etf_count": 1,
-    "value": -87898200.0,
-    "etf_list": [
-      "00985A"
-    ]
-  },
-  {
-    "stock_code": "3008",
-    "stock_name": "大立光電",
-    "etf_count": 1,
-    "value": -85500000.0,
-    "etf_list": [
-      "00418A"
-    ]
-  },
-  {
-    "stock_code": "2345",
-    "stock_name": "智邦科技",
-    "etf_count": 1,
-    "value": -82565000.0,
-    "etf_list": [
-      "00985A"
-    ]
-  },
-  {
-    "stock_code": "6488",
-    "stock_name": "環球晶圓",
-    "etf_count": 1,
-    "value": -67527000.0,
-    "etf_list": [
-      "00985A"
     ]
   }
 ]

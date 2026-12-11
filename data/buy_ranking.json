@@ -2,10 +2,9 @@
   {
     "stock_code": "3443",
     "stock_name": "創意電子",
-    "etf_count": 2,
-    "value": 992070000.0,
+    "etf_count": 1,
+    "value": 985500000.0,
     "etf_list": [
-      "00404A",
       "00406A"
     ]
   },
@@ -19,21 +18,31 @@
     ]
   },
   {
-    "stock_code": "3702",
-    "stock_name": "大聯大控股",
+    "stock_code": "7769",
+    "stock_name": "鴻勁",
     "etf_count": 1,
-    "value": 412171200.0,
+    "value": 501020000.0,
     "etf_list": [
-      "00985A"
+      "00406A"
     ]
   },
   {
-    "stock_code": "6223",
-    "stock_name": "旺矽科技",
-    "etf_count": 1,
-    "value": 393380000.0,
+    "stock_code": "5536",
+    "stock_name": "聖暉*",
+    "etf_count": 2,
+    "value": 447924000.0,
     "etf_list": [
-      "00991A"
+      "00400A",
+      "00982A"
+    ]
+  },
+  {
+    "stock_code": "3702",
+    "stock_name": "大聯大控股",
+    "etf_count": 1,
+    "value": 436856000.0,
+    "etf_list": [
+      "00985A"
     ]
   },
   {
@@ -46,12 +55,31 @@
     ]
   },
   {
+    "stock_code": "6223",
+    "stock_name": "旺矽科技",
+    "etf_count": 1,
+    "value": 354220000.0,
+    "etf_list": [
+      "00991A"
+    ]
+  },
+  {
     "stock_code": "2383",
     "stock_name": "台光電",
     "etf_count": 1,
     "value": 297750000.0,
     "etf_list": [
       "00403A"
+    ]
+  },
+  {
+    "stock_code": "2330",
+    "stock_name": "台灣積體電路製造",
+    "etf_count": 2,
+    "value": 291180000.0,
+    "etf_list": [
+      "00404A",
+      "00406A"
     ]
   },
   {
@@ -64,32 +92,58 @@
     ]
   },
   {
-    "stock_code": "5274",
-    "stock_name": "信驊科技",
-    "etf_count": 1,
-    "value": 178725000.0,
-    "etf_list": [
-      "00991A"
-    ]
-  },
-  {
     "stock_code": "3036",
     "stock_name": "文曄科技",
     "etf_count": 1,
-    "value": 169510000.0,
+    "value": 186762500.0,
     "etf_list": [
       "00985A"
     ]
   },
   {
-    "stock_code": "5274",
-    "stock_name": "信驊",
-    "etf_count": 3,
-    "value": 154895000.0,
+    "stock_code": "6147",
+    "stock_name": "頎邦",
+    "etf_count": 1,
+    "value": 172339000.0,
     "etf_list": [
-      "00407A",
-      "00408A",
-      "00994A"
+      "00400A"
+    ]
+  },
+  {
+    "stock_code": "6446",
+    "stock_name": "藥華藥",
+    "etf_count": 2,
+    "value": 170925000.0,
+    "etf_list": [
+      "00405A",
+      "00416A"
+    ]
+  },
+  {
+    "stock_code": "2316",
+    "stock_name": "楠梓電",
+    "etf_count": 1,
+    "value": 162135000.0,
+    "etf_list": [
+      "00982A"
+    ]
+  },
+  {
+    "stock_code": "5274",
+    "stock_name": "信驊科技",
+    "etf_count": 1,
+    "value": 160875000.0,
+    "etf_list": [
+      "00991A"
+    ]
+  },
+  {
+    "stock_code": "3653",
+    "stock_name": "健策",
+    "etf_count": 1,
+    "value": 153000000.0,
+    "etf_list": [
+      "00403A"
     ]
   },
   {
@@ -102,21 +156,24 @@
     ]
   },
   {
-    "stock_code": "5536",
-    "stock_name": "聖暉*",
-    "etf_count": 1,
-    "value": 138510000.0,
+    "stock_code": "3661",
+    "stock_name": "世芯-KY",
+    "etf_count": 2,
+    "value": 145600000.0,
     "etf_list": [
-      "00982A"
+      "00401A",
+      "00407A"
     ]
   },
   {
-    "stock_code": "5347",
-    "stock_name": "世界先進",
-    "etf_count": 1,
-    "value": 138159000.0,
+    "stock_code": "5274",
+    "stock_name": "信驊",
+    "etf_count": 3,
+    "value": 139425000.0,
     "etf_list": [
-      "00400A"
+      "00407A",
+      "00408A",
+      "00994A"
     ]
   },
   {
@@ -126,62 +183,6 @@
     "value": 137700000.0,
     "etf_list": [
       "00991A"
-    ]
-  },
-  {
-    "stock_code": "6257",
-    "stock_name": "Sigurd Microelectronics",
-    "etf_count": 1,
-    "value": 133471500.0,
-    "etf_list": [
-      "00400A"
-    ]
-  },
-  {
-    "stock_code": "3665",
-    "stock_name": "貿聯控股（BizLink Holding In",
-    "etf_count": 1,
-    "value": 124845000.0,
-    "etf_list": [
-      "00985A"
-    ]
-  },
-  {
-    "stock_code": "2345",
-    "stock_name": "智邦",
-    "etf_count": 3,
-    "value": 117950000.0,
-    "etf_list": [
-      "00407A",
-      "00408A",
-      "00994A"
-    ]
-  },
-  {
-    "stock_code": "3661",
-    "stock_name": "世芯-KY",
-    "etf_count": 1,
-    "value": 104000000.0,
-    "etf_list": [
-      "00407A"
-    ]
-  },
-  {
-    "stock_code": "3036",
-    "stock_name": "文曄",
-    "etf_count": 1,
-    "value": 100500000.0,
-    "etf_list": [
-      "00403A"
-    ]
-  },
-  {
-    "stock_code": "2049",
-    "stock_name": "上銀",
-    "etf_count": 1,
-    "value": 95700000.0,
-    "etf_list": [
-      "00403A"
     ]
   }
 ]
