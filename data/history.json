@@ -25,8 +25,8 @@
           "weight_after": 0.1,
           "weight_change": -1.1,
           "shares_change": -1276000.0,
-          "close_price": 247.0,
-          "amount_change": -315172000.0
+          "close_price": 222.5,
+          "amount_change": -283910000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -53,8 +53,8 @@
           "weight_after": 10.63,
           "weight_change": -1.85,
           "shares_change": -263000.0,
-          "close_price": 2110.0,
-          "amount_change": -554930000.0
+          "close_price": 2010.0,
+          "amount_change": -528630000.0
         }
       ],
       "2890": [
@@ -68,8 +68,8 @@
           "weight_after": 0.23,
           "weight_change": 0.23,
           "shares_change": 1649000.0,
-          "close_price": 36.5,
-          "amount_change": 60188500.0
+          "close_price": 36.15,
+          "amount_change": 59611350.0
         }
       ],
       "2891": [
@@ -83,8 +83,8 @@
           "weight_after": 0.36,
           "weight_change": -1.06,
           "shares_change": -4897000.0,
-          "close_price": 60.3,
-          "amount_change": -295289100.0
+          "close_price": 57.0,
+          "amount_change": -279129000.0
         }
       ],
       "5347": [
@@ -143,8 +143,8 @@
           "weight_after": 0.46,
           "weight_change": 0.46,
           "shares_change": 881000.0,
-          "close_price": 151.5,
-          "amount_change": 133471500.0
+          "close_price": 137.0,
+          "amount_change": 120697000.0
         }
       ],
       "6278": [
@@ -158,8 +158,8 @@
           "weight_after": 1.84,
           "weight_change": -0.46,
           "shares_change": -700000.0,
-          "close_price": 184.0,
-          "amount_change": -128800000.0
+          "close_price": 168.5,
+          "amount_change": -117950000.0
         },
         {
           "trade_date": "2026-11-25",
@@ -693,8 +693,8 @@
           "weight_after": 2.59,
           "weight_change": 0.24,
           "shares_change": 46000.0,
-          "close_price": 259.5,
-          "amount_change": 11937000.0
+          "close_price": 251.5,
+          "amount_change": 11569000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -734,8 +734,8 @@
           "weight_after": 2.65,
           "weight_change": 0.6,
           "shares_change": 428000.0,
-          "close_price": 46.45,
-          "amount_change": 19880600.0
+          "close_price": 46.75,
+          "amount_change": 20009000.0
         }
       ],
       "3661": [
@@ -749,8 +749,8 @@
           "weight_after": 0.91,
           "weight_change": 0.91,
           "shares_change": 10000.0,
-          "close_price": 4160.0,
-          "amount_change": 41600000.0
+          "close_price": 3765.0,
+          "amount_change": 37650000.0
         }
       ],
       "6285": [
@@ -764,8 +764,8 @@
           "weight_after": 2.04,
           "weight_change": 0.49,
           "shares_change": 94000.0,
-          "close_price": 211.0,
-          "amount_change": 19834000.0
+          "close_price": 198.0,
+          "amount_change": 18612000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -1392,8 +1392,8 @@
           "weight_after": 0.08,
           "weight_change": 0.08,
           "shares_change": 300000.0,
-          "close_price": 319.0,
-          "amount_change": 95700000.0
+          "close_price": 287.5,
+          "amount_change": 86250000.0
         }
       ],
       "2059": [
@@ -1407,8 +1407,8 @@
           "weight_after": 0.25,
           "weight_change": -0.17,
           "shares_change": -30000.0,
-          "close_price": 6525.0,
-          "amount_change": -195750000.0
+          "close_price": 5875.0,
+          "amount_change": -176250000.0
         }
       ],
       "2360": [
@@ -1422,8 +1422,8 @@
           "weight_after": 0.28,
           "weight_change": 0.06,
           "shares_change": 80000.0,
-          "close_price": 1120.0,
-          "amount_change": 89600000.0
+          "close_price": 1010.0,
+          "amount_change": 80800000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -1463,8 +1463,8 @@
           "weight_after": 0.71,
           "weight_change": -0.1,
           "shares_change": -76000.0,
-          "close_price": 719.0,
-          "amount_change": -54644000.0
+          "close_price": 648.0,
+          "amount_change": -49248000.0
         },
         {
           "trade_date": "2026-11-30",
@@ -1504,8 +1504,8 @@
           "weight_after": 5.3,
           "weight_change": 0.14,
           "shares_change": 75000.0,
-          "close_price": 3970.0,
-          "amount_change": 297750000.0
+          "close_price": 3590.0,
+          "amount_change": 269250000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -1571,8 +1571,8 @@
           "weight_after": 1.63,
           "weight_change": 0.08,
           "shares_change": 35000.0,
-          "close_price": 4275.0,
-          "amount_change": 149625000.0
+          "close_price": 3895.0,
+          "amount_change": 136325000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -1599,8 +1599,8 @@
           "weight_after": 0.09,
           "weight_change": 0.09,
           "shares_change": 600000.0,
-          "close_price": 167.5,
-          "amount_change": 100500000.0
+          "close_price": 164.0,
+          "amount_change": 98400000.0
         }
       ],
       "3653": [
@@ -1614,8 +1614,8 @@
           "weight_after": 5.1,
           "weight_change": 0.52,
           "shares_change": 30000.0,
-          "close_price": 5100.0,
-          "amount_change": 153000000.0
+          "close_price": 4720.0,
+          "amount_change": 141600000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -1642,8 +1642,8 @@
           "weight_after": 0.0,
           "weight_change": -0.53,
           "shares_change": -419000.0,
-          "close_price": 1435.0,
-          "amount_change": -601265000.0
+          "close_price": 1295.0,
+          "amount_change": -542605000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -1724,8 +1724,8 @@
           "weight_after": 1.44,
           "weight_change": -0.27,
           "shares_change": -210000.0,
-          "close_price": 614.0,
-          "amount_change": -128940000.0
+          "close_price": 553.0,
+          "amount_change": -116130000.0
         }
       ],
       "2308": [
@@ -2338,8 +2338,8 @@
           "weight_after": 1.71,
           "weight_change": 0.52,
           "shares_change": 212000.0,
-          "close_price": 88.1,
-          "amount_change": 18677200.0
+          "close_price": 83.4,
+          "amount_change": 17680800.0
         },
         {
           "trade_date": "2026-12-04",
@@ -2366,8 +2366,8 @@
           "weight_after": 3.08,
           "weight_change": 2.65,
           "shares_change": 436000.0,
-          "close_price": 213.0,
-          "amount_change": 92868000.0
+          "close_price": 206.0,
+          "amount_change": 89816000.0
         }
       ],
       "2330": [
@@ -2381,8 +2381,8 @@
           "weight_after": 22.61,
           "weight_change": 0.16,
           "shares_change": 8000.0,
-          "close_price": 2110.0,
-          "amount_change": 16880000.0
+          "close_price": 2010.0,
+          "amount_change": 16080000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -2409,8 +2409,8 @@
           "weight_after": 0.73,
           "weight_change": -0.74,
           "shares_change": -367000.0,
-          "close_price": 71.3,
-          "amount_change": -26167100.0
+          "close_price": 70.4,
+          "amount_change": -25836800.0
         }
       ],
       "2360": [
@@ -2424,8 +2424,8 @@
           "weight_after": 0.0,
           "weight_change": -0.41,
           "shares_change": -13000.0,
-          "close_price": 1120.0,
-          "amount_change": -14560000.0
+          "close_price": 1010.0,
+          "amount_change": -13130000.0
         }
       ],
       "2382": [
@@ -2439,8 +2439,8 @@
           "weight_after": 0.0,
           "weight_change": -0.42,
           "shares_change": -55000.0,
-          "close_price": 268.0,
-          "amount_change": -14740000.0
+          "close_price": 261.5,
+          "amount_change": -14382500.0
         }
       ],
       "2404": [
@@ -2454,8 +2454,8 @@
           "weight_after": 0.7,
           "weight_change": 0.7,
           "shares_change": 27000.0,
-          "close_price": 966.0,
-          "amount_change": 26082000.0
+          "close_price": 880.0,
+          "amount_change": 23760000.0
         }
       ],
       "2603": [
@@ -2469,8 +2469,8 @@
           "weight_after": 1.79,
           "weight_change": 0.45,
           "shares_change": 62000.0,
-          "close_price": 259.5,
-          "amount_change": 16089000.0
+          "close_price": 251.5,
+          "amount_change": 15593000.0
         },
         {
           "trade_date": "2026-12-07",
@@ -2497,8 +2497,8 @@
           "weight_after": 1.38,
           "weight_change": 1.38,
           "shares_change": 1095000.0,
-          "close_price": 43.95,
-          "amount_change": 48125250.0
+          "close_price": 42.7,
+          "amount_change": 46756500.0
         }
       ],
       "2851": [
@@ -2512,8 +2512,8 @@
           "weight_after": 1.75,
           "weight_change": 0.56,
           "shares_change": 406000.0,
-          "close_price": 44.4,
-          "amount_change": 18026400.0
+          "close_price": 42.9,
+          "amount_change": 17417400.0
         },
         {
           "trade_date": "2026-12-04",
@@ -2540,8 +2540,8 @@
           "weight_after": 0.0,
           "weight_change": -3.05,
           "shares_change": -1150000.0,
-          "close_price": 95.6,
-          "amount_change": -109940000.0
+          "close_price": 93.1,
+          "amount_change": -107065000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -2568,8 +2568,8 @@
           "weight_after": 3.38,
           "weight_change": 0.26,
           "shares_change": 135000.0,
-          "close_price": 62.2,
-          "amount_change": 8397000.0
+          "close_price": 59.4,
+          "amount_change": 8019000.0
         }
       ],
       "2887": [
@@ -2583,8 +2583,8 @@
           "weight_after": 2.27,
           "weight_change": 0.52,
           "shares_change": 551000.0,
-          "close_price": 32.1,
-          "amount_change": 17687100.0
+          "close_price": 30.85,
+          "amount_change": 16998350.0
         },
         {
           "trade_date": "2026-12-04",
@@ -2611,8 +2611,8 @@
           "weight_after": 0.0,
           "weight_change": -1.0,
           "shares_change": -977000.0,
-          "close_price": 36.5,
-          "amount_change": -35660500.0
+          "close_price": 36.15,
+          "amount_change": -35318550.0
         }
       ],
       "3029": [
@@ -2626,8 +2626,8 @@
           "weight_after": 0.44,
           "weight_change": 0.44,
           "shares_change": 104000.0,
-          "close_price": 150.0,
-          "amount_change": 15600000.0
+          "close_price": 145.0,
+          "amount_change": 15080000.0
         }
       ],
       "3044": [
@@ -2641,8 +2641,8 @@
           "weight_after": 0.99,
           "weight_change": 0.99,
           "shares_change": 70000.0,
-          "close_price": 518.0,
-          "amount_change": 36260000.0
+          "close_price": 482.0,
+          "amount_change": 33740000.0
         }
       ],
       "3374": [
@@ -2671,8 +2671,8 @@
           "weight_after": 1.67,
           "weight_change": 0.62,
           "shares_change": 4000.0,
-          "close_price": 5100.0,
-          "amount_change": 20400000.0
+          "close_price": 4720.0,
+          "amount_change": 18880000.0
         }
       ],
       "4961": [
@@ -2686,8 +2686,8 @@
           "weight_after": 1.79,
           "weight_change": 1.21,
           "shares_change": 227000.0,
-          "close_price": 183.5,
-          "amount_change": 41654500.0
+          "close_price": 178.0,
+          "amount_change": 40406000.0
         }
       ],
       "6206": [
@@ -2701,8 +2701,8 @@
           "weight_after": 0.2,
           "weight_change": -0.46,
           "shares_change": -157000.0,
-          "close_price": 107.0,
-          "amount_change": -16799000.0
+          "close_price": 104.0,
+          "amount_change": -16328000.0
         }
       ],
       "6223": [
@@ -2731,8 +2731,8 @@
           "weight_after": 0.28,
           "weight_change": -0.15,
           "shares_change": -63000.0,
-          "close_price": 83.7,
-          "amount_change": -5273100.0
+          "close_price": 77.5,
+          "amount_change": -4882500.0
         }
       ],
       "6531": [
@@ -2746,8 +2746,8 @@
           "weight_after": 0.26,
           "weight_change": 0.26,
           "shares_change": 20000.0,
-          "close_price": 486.5,
-          "amount_change": 9730000.0
+          "close_price": 438.0,
+          "amount_change": 8760000.0
         }
       ],
       "6669": [
@@ -2761,8 +2761,8 @@
           "weight_after": 0.29,
           "weight_change": -0.72,
           "shares_change": -17000.0,
-          "close_price": 1480.0,
-          "amount_change": -25160000.0
+          "close_price": 1400.0,
+          "amount_change": -23800000.0
         }
       ],
       "6691": [
@@ -2776,8 +2776,8 @@
           "weight_after": 0.68,
           "weight_change": -0.71,
           "shares_change": -43000.0,
-          "close_price": 568.0,
-          "amount_change": -24424000.0
+          "close_price": 531.0,
+          "amount_change": -22833000.0
         }
       ],
       "6782": [
@@ -2791,8 +2791,8 @@
           "weight_after": 0.83,
           "weight_change": 0.83,
           "shares_change": 84000.0,
-          "close_price": 340.5,
-          "amount_change": 28602000.0
+          "close_price": 337.5,
+          "amount_change": 28350000.0
         }
       ],
       "7769": [
@@ -2806,8 +2806,8 @@
           "weight_after": 0.32,
           "weight_change": -0.78,
           "shares_change": -9000.0,
-          "close_price": 3055.0,
-          "amount_change": -27495000.0
+          "close_price": 2750.0,
+          "amount_change": -24750000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -2834,8 +2834,8 @@
           "weight_after": 0.57,
           "weight_change": -0.15,
           "shares_change": -24000.0,
-          "close_price": 210.0,
-          "amount_change": -5040000.0
+          "close_price": 204.0,
+          "amount_change": -4896000.0
         }
       ],
       "8299": [
@@ -3098,8 +3098,8 @@
           "weight_after": 0.76,
           "weight_change": 0.18,
           "shares_change": 50000.0,
-          "close_price": 694.0,
-          "amount_change": 34700000.0
+          "close_price": 643.0,
+          "amount_change": 32150000.0
         },
         {
           "trade_date": "2026-11-27",
@@ -3141,8 +3141,8 @@
           "weight_after": 0.59,
           "weight_change": -1.17,
           "shares_change": -700000.0,
-          "close_price": 315.5,
-          "amount_change": -220850000.0
+          "close_price": 297.0,
+          "amount_change": -207900000.0
         }
       ],
       "6446": [
@@ -3156,8 +3156,8 @@
           "weight_after": 0.54,
           "weight_change": 0.53,
           "shares_change": 70000.0,
-          "close_price": 1325.0,
-          "amount_change": 92750000.0
+          "close_price": 1285.0,
+          "amount_change": 89950000.0
         }
       ],
       "6805": [
@@ -3171,8 +3171,8 @@
           "weight_after": 0.0,
           "weight_change": -0.61,
           "shares_change": -71000.0,
-          "close_price": 1560.0,
-          "amount_change": -110760000.0
+          "close_price": 1405.0,
+          "amount_change": -99755000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -3199,8 +3199,8 @@
           "weight_after": 2.6,
           "weight_change": -2.01,
           "shares_change": -500000.0,
-          "close_price": 614.0,
-          "amount_change": -307000000.0
+          "close_price": 553.0,
+          "amount_change": -276500000.0
         }
       ],
       "2345": [
@@ -3407,8 +3407,8 @@
           "weight_after": 9.35,
           "weight_change": 0.06,
           "shares_change": 130000.0,
-          "close_price": 2110.0,
-          "amount_change": 274300000.0
+          "close_price": 2010.0,
+          "amount_change": 261300000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -3487,8 +3487,8 @@
           "weight_after": 1.94,
           "weight_change": -0.14,
           "shares_change": 170000.0,
-          "close_price": 719.0,
-          "amount_change": 122230000.0
+          "close_price": 648.0,
+          "amount_change": 110160000.0
         },
         {
           "trade_date": "2026-11-26",
@@ -3515,8 +3515,8 @@
           "weight_after": 3.39,
           "weight_change": 0.25,
           "shares_change": 150000.0,
-          "close_price": 6570.0,
-          "amount_change": 985500000.0
+          "close_price": 5915.0,
+          "amount_change": 887250000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -3556,8 +3556,8 @@
           "weight_after": 3.87,
           "weight_change": 0.26,
           "shares_change": 1383000.0,
-          "close_price": 536.0,
-          "amount_change": 741288000.0
+          "close_price": 490.0,
+          "amount_change": 677670000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -3623,8 +3623,8 @@
           "weight_after": 0.8,
           "weight_change": 0.16,
           "shares_change": 103000.0,
-          "close_price": 3525.0,
-          "amount_change": 363075000.0
+          "close_price": 3175.0,
+          "amount_change": 327025000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -3677,8 +3677,8 @@
           "weight_after": 0.59,
           "weight_change": 0.24,
           "shares_change": 164000.0,
-          "close_price": 3055.0,
-          "amount_change": 501020000.0
+          "close_price": 2750.0,
+          "amount_change": 451000000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -4886,8 +4886,8 @@
           "weight_after": 3.83,
           "weight_change": 0.48,
           "shares_change": 58000.0,
-          "close_price": 1685.0,
-          "amount_change": 97730000.0
+          "close_price": 1535.0,
+          "amount_change": 89030000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -4940,8 +4940,8 @@
           "weight_after": 6.82,
           "weight_change": 0.45,
           "shares_change": 11000.0,
-          "close_price": 3795.0,
-          "amount_change": 41745000.0
+          "close_price": 3485.0,
+          "amount_change": 38335000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -4981,8 +4981,8 @@
           "weight_after": 1.56,
           "weight_change": 0.53,
           "shares_change": 25000.0,
-          "close_price": 4160.0,
-          "amount_change": 104000000.0
+          "close_price": 3765.0,
+          "amount_change": 94125000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -6682,8 +6682,8 @@
           "weight_after": 1.95,
           "weight_change": -2.04,
           "shares_change": -100000.0,
-          "close_price": 247.0,
-          "amount_change": -24700000.0
+          "close_price": 222.5,
+          "amount_change": -22250000.0
         }
       ],
       "1815": [
@@ -6725,8 +6725,8 @@
           "weight_after": 4.94,
           "weight_change": -0.73,
           "shares_change": -4000.0,
-          "close_price": 2110.0,
-          "amount_change": -8440000.0
+          "close_price": 2010.0,
+          "amount_change": -8040000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -6779,8 +6779,8 @@
           "weight_after": 3.29,
           "weight_change": 0.35,
           "shares_change": 3000.0,
-          "close_price": 1685.0,
-          "amount_change": 5055000.0
+          "close_price": 1535.0,
+          "amount_change": 4605000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -6876,8 +6876,8 @@
           "weight_after": 2.02,
           "weight_change": -1.4,
           "shares_change": -4000.0,
-          "close_price": 4160.0,
-          "amount_change": -16640000.0
+          "close_price": 3765.0,
+          "amount_change": -15060000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -7713,8 +7713,8 @@
           "weight_after": 2.36,
           "weight_change": 0.19,
           "shares_change": 2000.0,
-          "close_price": 6525.0,
-          "amount_change": 13050000.0
+          "close_price": 5875.0,
+          "amount_change": 11750000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -7782,8 +7782,8 @@
           "weight_after": 1.54,
           "weight_change": 0.49,
           "shares_change": 55000.0,
-          "close_price": 619.0,
-          "amount_change": 34045000.0
+          "close_price": 558.0,
+          "amount_change": 30690000.0
         }
       ],
       "3189": [
@@ -7797,8 +7797,8 @@
           "weight_after": 0.0,
           "weight_change": -1.49,
           "shares_change": -200000.0,
-          "close_price": 475.0,
-          "amount_change": -95000000.0
+          "close_price": 427.5,
+          "amount_change": -85500000.0
         }
       ],
       "3455": [
@@ -7868,8 +7868,8 @@
           "weight_after": 1.27,
           "weight_change": 1.27,
           "shares_change": 59000.0,
-          "close_price": 1325.0,
-          "amount_change": 78175000.0
+          "close_price": 1285.0,
+          "amount_change": 75815000.0
         }
       ],
       "6515": [
@@ -7883,8 +7883,8 @@
           "weight_after": 2.34,
           "weight_change": 0.23,
           "shares_change": 4000.0,
-          "close_price": 3525.0,
-          "amount_change": 14100000.0
+          "close_price": 3175.0,
+          "amount_change": 12700000.0
         }
       ],
       "3026": [
@@ -8059,8 +8059,8 @@
           "weight_after": 2.02,
           "weight_change": -1.12,
           "shares_change": -20000.0,
-          "close_price": 4275.0,
-          "amount_change": -85500000.0
+          "close_price": 3895.0,
+          "amount_change": -77900000.0
         },
         {
           "trade_date": "2026-11-25",
@@ -8087,8 +8087,8 @@
           "weight_after": 1.81,
           "weight_change": -0.65,
           "shares_change": -60000.0,
-          "close_price": 614.0,
-          "amount_change": -36840000.0
+          "close_price": 553.0,
+          "amount_change": -33180000.0
         }
       ],
       "2059": [
@@ -8512,8 +8512,8 @@
           "weight_after": 8.24,
           "weight_change": -0.18,
           "shares_change": -339000.0,
-          "close_price": 3795.0,
-          "amount_change": -1286505000.0
+          "close_price": 3485.0,
+          "amount_change": -1181415000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -9290,8 +9290,8 @@
           "weight_after": 1.19,
           "weight_change": 0.5,
           "shares_change": 1201000.0,
-          "close_price": 135.0,
-          "amount_change": 162135000.0
+          "close_price": 128.5,
+          "amount_change": 154328500.0
         },
         {
           "trade_date": "2026-12-09",
@@ -9331,8 +9331,8 @@
           "weight_after": 0.78,
           "weight_change": 0.23,
           "shares_change": 300000.0,
-          "close_price": 290.5,
-          "amount_change": 87150000.0
+          "close_price": 261.5,
+          "amount_change": 78450000.0
         }
       ],
       "5536": [
@@ -9374,8 +9374,8 @@
           "weight_after": 3.52,
           "weight_change": -1.58,
           "shares_change": -1202000.0,
-          "close_price": 486.5,
-          "amount_change": -584773000.0
+          "close_price": 438.0,
+          "amount_change": -526476000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -9561,8 +9561,8 @@
           "weight_after": 0.0,
           "weight_change": -0.1,
           "shares_change": -403000.0,
-          "close_price": 59.7,
-          "amount_change": -24059100.0
+          "close_price": 56.0,
+          "amount_change": -22568000.0
         },
         {
           "trade_date": "2026-11-24",
@@ -9589,8 +9589,8 @@
           "weight_after": 0.0,
           "weight_change": -0.51,
           "shares_change": -2177000.0,
-          "close_price": 58.9,
-          "amount_change": -128225300.0
+          "close_price": 56.1,
+          "amount_change": -122129700.0
         }
       ],
       "1605": [
@@ -9604,8 +9604,8 @@
           "weight_after": 0.99,
           "weight_change": -0.8,
           "shares_change": -7160000.0,
-          "close_price": 29.1,
-          "amount_change": -208356000.0
+          "close_price": 27.8,
+          "amount_change": -199048000.0
         },
         {
           "trade_date": "2026-11-26",
@@ -9632,8 +9632,8 @@
           "weight_after": 1.06,
           "weight_change": 1.06,
           "shares_change": 4142000.0,
-          "close_price": 64.6,
-          "amount_change": 267573200.0
+          "close_price": 59.9,
+          "amount_change": 248105800.0
         }
       ],
       "2059": [
@@ -9647,8 +9647,8 @@
           "weight_after": 3.05,
           "weight_change": 0.4,
           "shares_change": 18000.0,
-          "close_price": 6525.0,
-          "amount_change": 117450000.0
+          "close_price": 5875.0,
+          "amount_change": 105750000.0
         }
       ],
       "2303": [
@@ -9662,8 +9662,8 @@
           "weight_after": 3.07,
           "weight_change": -0.52,
           "shares_change": -1735000.0,
-          "close_price": 88.1,
-          "amount_change": -152853500.0
+          "close_price": 83.4,
+          "amount_change": -144699000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -9690,8 +9690,8 @@
           "weight_after": 2.36,
           "weight_change": -0.27,
           "shares_change": -168000.0,
-          "close_price": 367.5,
-          "amount_change": -61740000.0
+          "close_price": 331.0,
+          "amount_change": -55608000.0
         }
       ],
       "2344": [
@@ -9705,8 +9705,8 @@
           "weight_after": 1.48,
           "weight_change": 0.29,
           "shares_change": 701000.0,
-          "close_price": 109.0,
-          "amount_change": 76409000.0
+          "close_price": 101.0,
+          "amount_change": 70801000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -9759,8 +9759,8 @@
           "weight_after": 2.58,
           "weight_change": -0.37,
           "shares_change": -49000.0,
-          "close_price": 1685.0,
-          "amount_change": -82565000.0
+          "close_price": 1535.0,
+          "amount_change": -75215000.0
         }
       ],
       "2603": [
@@ -9774,8 +9774,8 @@
           "weight_after": 0.5,
           "weight_change": -0.9,
           "shares_change": -859000.0,
-          "close_price": 259.5,
-          "amount_change": -222910500.0
+          "close_price": 251.5,
+          "amount_change": -216038500.0
         },
         {
           "trade_date": "2026-12-03",
@@ -9802,8 +9802,8 @@
           "weight_after": 0.5,
           "weight_change": -0.87,
           "shares_change": -3793000.0,
-          "close_price": 57.3,
-          "amount_change": -217338900.0
+          "close_price": 55.2,
+          "amount_change": -209373600.0
         },
         {
           "trade_date": "2026-12-03",
@@ -9830,8 +9830,8 @@
           "weight_after": 0.49,
           "weight_change": -0.77,
           "shares_change": -9929000.0,
-          "close_price": 21.25,
-          "amount_change": -210991250.0
+          "close_price": 20.65,
+          "amount_change": -205033850.0
         },
         {
           "trade_date": "2026-12-03",
@@ -9858,8 +9858,8 @@
           "weight_after": 4.15,
           "weight_change": 1.07,
           "shares_change": 1115000.0,
-          "close_price": 167.5,
-          "amount_change": 186762500.0
+          "close_price": 164.0,
+          "amount_change": 182860000.0
         },
         {
           "trade_date": "2026-11-27",
@@ -9981,8 +9981,8 @@
           "weight_after": 1.53,
           "weight_change": 0.12,
           "shares_change": 113000.0,
-          "close_price": 475.0,
-          "amount_change": 53675000.0
+          "close_price": 427.5,
+          "amount_change": 48307500.0
         },
         {
           "trade_date": "2026-12-07",
@@ -10009,8 +10009,8 @@
           "weight_after": 1.96,
           "weight_change": 0.41,
           "shares_change": 87000.0,
-          "close_price": 1435.0,
-          "amount_change": 124845000.0
+          "close_price": 1295.0,
+          "amount_change": 112665000.0
         }
       ],
       "3702": [
@@ -10024,8 +10024,8 @@
           "weight_after": 1.84,
           "weight_change": 1.84,
           "shares_change": 5380000.0,
-          "close_price": 81.2,
-          "amount_change": 436856000.0
+          "close_price": 79.8,
+          "amount_change": 429324000.0
         }
       ],
       "6442": [
@@ -10039,8 +10039,8 @@
           "weight_after": 2.66,
           "weight_change": -0.35,
           "shares_change": -57000.0,
-          "close_price": 997.0,
-          "amount_change": -56829000.0
+          "close_price": 898.0,
+          "amount_change": -51186000.0
         },
         {
           "trade_date": "2026-12-07",
@@ -10093,8 +10093,8 @@
           "weight_after": 1.26,
           "weight_change": 0.2,
           "shares_change": 22000.0,
-          "close_price": 1325.0,
-          "amount_change": 29150000.0
+          "close_price": 1285.0,
+          "amount_change": 28270000.0
         },
         {
           "trade_date": "2026-11-24",
@@ -10175,8 +10175,8 @@
           "weight_after": 2.94,
           "weight_change": 0.11,
           "shares_change": 16000.0,
-          "close_price": 1480.0,
-          "amount_change": 23680000.0
+          "close_price": 1400.0,
+          "amount_change": 22400000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -10203,8 +10203,8 @@
           "weight_after": 1.21,
           "weight_change": 0.26,
           "shares_change": 27000.0,
-          "close_price": 1300.0,
-          "amount_change": 35100000.0
+          "close_price": 1245.0,
+          "amount_change": 33615000.0
         },
         {
           "trade_date": "2026-11-24",
@@ -10704,8 +10704,8 @@
           "weight_after": 0.0,
           "weight_change": -2.52,
           "shares_change": -60000.0,
-          "close_price": 719.0,
-          "amount_change": -43140000.0
+          "close_price": 648.0,
+          "amount_change": -38880000.0
         }
       ],
       "6515": [
@@ -10951,8 +10951,8 @@
           "weight_after": 0.0,
           "weight_change": -0.94,
           "shares_change": -160000.0,
-          "close_price": 2110.0,
-          "amount_change": -337600000.0
+          "close_price": 2010.0,
+          "amount_change": -321600000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -11173,8 +11173,8 @@
           "weight_after": 0.28,
           "weight_change": -1.95,
           "shares_change": -1050000.0,
-          "close_price": 1045.0,
-          "amount_change": -1097250000.0
+          "close_price": 955.0,
+          "amount_change": -1002750000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11227,8 +11227,8 @@
           "weight_after": 0.1,
           "weight_change": -0.11,
           "shares_change": -300000.0,
-          "close_price": 213.0,
-          "amount_change": -63900000.0
+          "close_price": 206.0,
+          "amount_change": -61800000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11268,8 +11268,8 @@
           "weight_after": 3.6,
           "weight_change": 0.19,
           "shares_change": 50000.0,
-          "close_price": 1685.0,
-          "amount_change": 84250000.0
+          "close_price": 1535.0,
+          "amount_change": 76750000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -11335,8 +11335,8 @@
           "weight_after": 0.46,
           "weight_change": -1.53,
           "shares_change": -1141000.0,
-          "close_price": 719.0,
-          "amount_change": -820379000.0
+          "close_price": 648.0,
+          "amount_change": -739368000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11402,8 +11402,8 @@
           "weight_after": 0.1,
           "weight_change": -0.12,
           "shares_change": -250000.0,
-          "close_price": 268.0,
-          "amount_change": -67000000.0
+          "close_price": 261.5,
+          "amount_change": -65375000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11456,8 +11456,8 @@
           "weight_after": 0.1,
           "weight_change": -0.11,
           "shares_change": -400000.0,
-          "close_price": 156.5,
-          "amount_change": -62600000.0
+          "close_price": 149.0,
+          "amount_change": -59600000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11497,8 +11497,8 @@
           "weight_after": 4.22,
           "weight_change": 0.66,
           "shares_change": 27000.0,
-          "close_price": 5100.0,
-          "amount_change": 137700000.0
+          "close_price": 4720.0,
+          "amount_change": 127440000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -11525,8 +11525,8 @@
           "weight_after": 0.25,
           "weight_change": -0.73,
           "shares_change": -280000.0,
-          "close_price": 1435.0,
-          "amount_change": -401800000.0
+          "close_price": 1295.0,
+          "amount_change": -362600000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -11592,8 +11592,8 @@
           "weight_after": 0.27,
           "weight_change": -1.25,
           "shares_change": -1950000.0,
-          "close_price": 344.0,
-          "amount_change": -670800000.0
+          "close_price": 310.0,
+          "amount_change": -604500000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -12574,8 +12574,8 @@
           "weight_after": 0.51,
           "weight_change": -0.21,
           "shares_change": -200000.0,
-          "close_price": 453.5,
-          "amount_change": -90700000.0
+          "close_price": 410.0,
+          "amount_change": -82000000.0
         }
       ],
       "2383": [
@@ -13208,8 +13208,8 @@
           "weight_after": 2.15,
           "weight_change": -1.53,
           "shares_change": -180000.0,
-          "close_price": 247.0,
-          "amount_change": -44460000.0
+          "close_price": 222.5,
+          "amount_change": -40050000.0
         }
       ],
       "1815": [
@@ -13251,8 +13251,8 @@
           "weight_after": 14.73,
           "weight_change": -0.95,
           "shares_change": -21000.0,
-          "close_price": 2110.0,
-          "amount_change": -44310000.0
+          "close_price": 2010.0,
+          "amount_change": -42210000.0
         },
         {
           "trade_date": "2026-12-09",
@@ -13305,8 +13305,8 @@
           "weight_after": 2.63,
           "weight_change": 0.61,
           "shares_change": 9000.0,
-          "close_price": 1685.0,
-          "amount_change": 15165000.0
+          "close_price": 1535.0,
+          "amount_change": 13815000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -13402,8 +13402,8 @@
           "weight_after": 1.76,
           "weight_change": -0.85,
           "shares_change": -6000.0,
-          "close_price": 4160.0,
-          "amount_change": -24960000.0
+          "close_price": 3765.0,
+          "amount_change": -22590000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -14170,8 +14170,8 @@
           "weight_after": 0.41,
           "weight_change": -0.49,
           "shares_change": -204000.0,
-          "close_price": 88.1,
-          "amount_change": -17972400.0
+          "close_price": 83.4,
+          "amount_change": -17013600.0
         },
         {
           "trade_date": "2026-11-25",
@@ -14198,8 +14198,8 @@
           "weight_after": 1.02,
           "weight_change": 0.29,
           "shares_change": 60000.0,
-          "close_price": 180.0,
-          "amount_change": 10800000.0
+          "close_price": 163.5,
+          "amount_change": 9810000.0
         },
         {
           "trade_date": "2026-12-04",
@@ -14323,8 +14323,8 @@
           "weight_after": 1.76,
           "weight_change": 0.23,
           "shares_change": 29000.0,
-          "close_price": 216.5,
-          "amount_change": 6278500.0
+          "close_price": 198.5,
+          "amount_change": 5756500.0
         },
         {
           "trade_date": "2026-12-09",
@@ -15303,8 +15303,8 @@
           "weight_after": 0.18,
           "weight_change": 0.18,
           "shares_change": 37000.0,
-          "close_price": 226.0,
-          "amount_change": 8362000.0
+          "close_price": 203.5,
+          "amount_change": 7529500.0
         }
       ],
       "2472": [
@@ -15318,8 +15318,8 @@
           "weight_after": 1.03,
           "weight_change": -1.1,
           "shares_change": -362000.0,
-          "close_price": 142.5,
-          "amount_change": -51585000.0
+          "close_price": 129.0,
+          "amount_change": -46698000.0
         }
       ],
       "3105": [
@@ -15402,8 +15402,8 @@
           "weight_after": 1.38,
           "weight_change": -0.55,
           "shares_change": -48000.0,
-          "close_price": 536.0,
-          "amount_change": -25728000.0
+          "close_price": 490.0,
+          "amount_change": -23520000.0
         },
         {
           "trade_date": "2026-12-03",
@@ -15456,8 +15456,8 @@
           "weight_after": 0.62,
           "weight_change": -0.55,
           "shares_change": -510000.0,
-          "close_price": 50.9,
-          "amount_change": -25959000.0
+          "close_price": 47.25,
+          "amount_change": -24097500.0
         },
         {
           "trade_date": "2026-12-09",
@@ -20740,8 +20740,8 @@
         "weight_after": 0.1,
         "weight_change": -1.1,
         "shares_change": -1276000.0,
-        "close_price": 247.0,
-        "amount_change": -315172000.0
+        "close_price": 222.5,
+        "amount_change": -283910000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -20753,8 +20753,8 @@
         "weight_after": 1.95,
         "weight_change": -2.04,
         "shares_change": -100000.0,
-        "close_price": 247.0,
-        "amount_change": -24700000.0
+        "close_price": 222.5,
+        "amount_change": -22250000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -20766,8 +20766,8 @@
         "weight_after": 2.15,
         "weight_change": -1.53,
         "shares_change": -180000.0,
-        "close_price": 247.0,
-        "amount_change": -44460000.0
+        "close_price": 222.5,
+        "amount_change": -40050000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -21210,8 +21210,8 @@
         "weight_after": 10.63,
         "weight_change": -1.85,
         "shares_change": -263000.0,
-        "close_price": 2110.0,
-        "amount_change": -554930000.0
+        "close_price": 2010.0,
+        "amount_change": -528630000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21223,8 +21223,8 @@
         "weight_after": 22.61,
         "weight_change": 0.16,
         "shares_change": 8000.0,
-        "close_price": 2110.0,
-        "amount_change": 16880000.0
+        "close_price": 2010.0,
+        "amount_change": 16080000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21236,8 +21236,8 @@
         "weight_after": 9.35,
         "weight_change": 0.06,
         "shares_change": 130000.0,
-        "close_price": 2110.0,
-        "amount_change": 274300000.0
+        "close_price": 2010.0,
+        "amount_change": 261300000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21249,8 +21249,8 @@
         "weight_after": 4.94,
         "weight_change": -0.73,
         "shares_change": -4000.0,
-        "close_price": 2110.0,
-        "amount_change": -8440000.0
+        "close_price": 2010.0,
+        "amount_change": -8040000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21262,8 +21262,8 @@
         "weight_after": 0.0,
         "weight_change": -0.94,
         "shares_change": -160000.0,
-        "close_price": 2110.0,
-        "amount_change": -337600000.0
+        "close_price": 2010.0,
+        "amount_change": -321600000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21275,8 +21275,8 @@
         "weight_after": 14.73,
         "weight_change": -0.95,
         "shares_change": -21000.0,
-        "close_price": 2110.0,
-        "amount_change": -44310000.0
+        "close_price": 2010.0,
+        "amount_change": -42210000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -21784,8 +21784,8 @@
         "weight_after": 0.23,
         "weight_change": 0.23,
         "shares_change": 1649000.0,
-        "close_price": 36.5,
-        "amount_change": 60188500.0
+        "close_price": 36.15,
+        "amount_change": 59611350.0
       },
       {
         "trade_date": "2026-12-11",
@@ -21797,8 +21797,8 @@
         "weight_after": 0.0,
         "weight_change": -1.0,
         "shares_change": -977000.0,
-        "close_price": 36.5,
-        "amount_change": -35660500.0
+        "close_price": 36.15,
+        "amount_change": -35318550.0
       },
       {
         "trade_date": "2026-12-03",
@@ -21838,8 +21838,8 @@
         "weight_after": 0.36,
         "weight_change": -1.06,
         "shares_change": -4897000.0,
-        "close_price": 60.3,
-        "amount_change": -295289100.0
+        "close_price": 57.0,
+        "amount_change": -279129000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -22184,8 +22184,8 @@
         "weight_after": 0.46,
         "weight_change": 0.46,
         "shares_change": 881000.0,
-        "close_price": 151.5,
-        "amount_change": 133471500.0
+        "close_price": 137.0,
+        "amount_change": 120697000.0
       },
       {
         "trade_date": "2026-12-07",
@@ -22238,8 +22238,8 @@
         "weight_after": 1.84,
         "weight_change": -0.46,
         "shares_change": -700000.0,
-        "close_price": 184.0,
-        "amount_change": -128800000.0
+        "close_price": 168.5,
+        "amount_change": -117950000.0
       },
       {
         "trade_date": "2026-11-30",
@@ -22292,8 +22292,8 @@
         "weight_after": 2.59,
         "weight_change": 0.24,
         "shares_change": 46000.0,
-        "close_price": 259.5,
-        "amount_change": 11937000.0
+        "close_price": 251.5,
+        "amount_change": 11569000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -22305,8 +22305,8 @@
         "weight_after": 1.79,
         "weight_change": 0.45,
         "shares_change": 62000.0,
-        "close_price": 259.5,
-        "amount_change": 16089000.0
+        "close_price": 251.5,
+        "amount_change": 15593000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -22318,8 +22318,8 @@
         "weight_after": 0.5,
         "weight_change": -0.9,
         "shares_change": -859000.0,
-        "close_price": 259.5,
-        "amount_change": -222910500.0
+        "close_price": 251.5,
+        "amount_change": -216038500.0
       },
       {
         "trade_date": "2026-12-09",
@@ -22463,8 +22463,8 @@
         "weight_after": 2.65,
         "weight_change": 0.6,
         "shares_change": 428000.0,
-        "close_price": 46.45,
-        "amount_change": 19880600.0
+        "close_price": 46.75,
+        "amount_change": 20009000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -22530,8 +22530,8 @@
         "weight_after": 0.91,
         "weight_change": 0.91,
         "shares_change": 10000.0,
-        "close_price": 4160.0,
-        "amount_change": 41600000.0
+        "close_price": 3765.0,
+        "amount_change": 37650000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -22543,8 +22543,8 @@
         "weight_after": 1.56,
         "weight_change": 0.53,
         "shares_change": 25000.0,
-        "close_price": 4160.0,
-        "amount_change": 104000000.0
+        "close_price": 3765.0,
+        "amount_change": 94125000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -22556,8 +22556,8 @@
         "weight_after": 2.02,
         "weight_change": -1.4,
         "shares_change": -4000.0,
-        "close_price": 4160.0,
-        "amount_change": -16640000.0
+        "close_price": 3765.0,
+        "amount_change": -15060000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -22569,8 +22569,8 @@
         "weight_after": 1.76,
         "weight_change": -0.85,
         "shares_change": -6000.0,
-        "close_price": 4160.0,
-        "amount_change": -24960000.0
+        "close_price": 3765.0,
+        "amount_change": -22590000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -22948,8 +22948,8 @@
         "weight_after": 2.04,
         "weight_change": 0.49,
         "shares_change": 94000.0,
-        "close_price": 211.0,
-        "amount_change": 19834000.0
+        "close_price": 198.0,
+        "amount_change": 18612000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -23093,8 +23093,8 @@
         "weight_after": 0.08,
         "weight_change": 0.08,
         "shares_change": 300000.0,
-        "close_price": 319.0,
-        "amount_change": 95700000.0
+        "close_price": 287.5,
+        "amount_change": 86250000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -23121,8 +23121,8 @@
         "weight_after": 0.25,
         "weight_change": -0.17,
         "shares_change": -30000.0,
-        "close_price": 6525.0,
-        "amount_change": -195750000.0
+        "close_price": 5875.0,
+        "amount_change": -176250000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23134,8 +23134,8 @@
         "weight_after": 2.36,
         "weight_change": 0.19,
         "shares_change": 2000.0,
-        "close_price": 6525.0,
-        "amount_change": 13050000.0
+        "close_price": 5875.0,
+        "amount_change": 11750000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23147,8 +23147,8 @@
         "weight_after": 3.05,
         "weight_change": 0.4,
         "shares_change": 18000.0,
-        "close_price": 6525.0,
-        "amount_change": 117450000.0
+        "close_price": 5875.0,
+        "amount_change": 105750000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -23409,8 +23409,8 @@
         "weight_after": 0.28,
         "weight_change": 0.06,
         "shares_change": 80000.0,
-        "close_price": 1120.0,
-        "amount_change": 89600000.0
+        "close_price": 1010.0,
+        "amount_change": 80800000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23422,8 +23422,8 @@
         "weight_after": 0.0,
         "weight_change": -0.41,
         "shares_change": -13000.0,
-        "close_price": 1120.0,
-        "amount_change": -14560000.0
+        "close_price": 1010.0,
+        "amount_change": -13130000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -23632,8 +23632,8 @@
         "weight_after": 0.71,
         "weight_change": -0.1,
         "shares_change": -76000.0,
-        "close_price": 719.0,
-        "amount_change": -54644000.0
+        "close_price": 648.0,
+        "amount_change": -49248000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23645,8 +23645,8 @@
         "weight_after": 1.94,
         "weight_change": -0.14,
         "shares_change": 170000.0,
-        "close_price": 719.0,
-        "amount_change": 122230000.0
+        "close_price": 648.0,
+        "amount_change": 110160000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23658,8 +23658,8 @@
         "weight_after": 0.0,
         "weight_change": -2.52,
         "shares_change": -60000.0,
-        "close_price": 719.0,
-        "amount_change": -43140000.0
+        "close_price": 648.0,
+        "amount_change": -38880000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -23671,8 +23671,8 @@
         "weight_after": 0.46,
         "weight_change": -1.53,
         "shares_change": -1141000.0,
-        "close_price": 719.0,
-        "amount_change": -820379000.0
+        "close_price": 648.0,
+        "amount_change": -739368000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -24050,8 +24050,8 @@
         "weight_after": 5.3,
         "weight_change": 0.14,
         "shares_change": 75000.0,
-        "close_price": 3970.0,
-        "amount_change": 297750000.0
+        "close_price": 3590.0,
+        "amount_change": 269250000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -24481,8 +24481,8 @@
         "weight_after": 1.63,
         "weight_change": 0.08,
         "shares_change": 35000.0,
-        "close_price": 4275.0,
-        "amount_change": 149625000.0
+        "close_price": 3895.0,
+        "amount_change": 136325000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -24494,8 +24494,8 @@
         "weight_after": 2.02,
         "weight_change": -1.12,
         "shares_change": -20000.0,
-        "close_price": 4275.0,
-        "amount_change": -85500000.0
+        "close_price": 3895.0,
+        "amount_change": -77900000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -24717,8 +24717,8 @@
         "weight_after": 0.09,
         "weight_change": 0.09,
         "shares_change": 600000.0,
-        "close_price": 167.5,
-        "amount_change": 100500000.0
+        "close_price": 164.0,
+        "amount_change": 98400000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -24730,8 +24730,8 @@
         "weight_after": 4.15,
         "weight_change": 1.07,
         "shares_change": 1115000.0,
-        "close_price": 167.5,
-        "amount_change": 186762500.0
+        "close_price": 164.0,
+        "amount_change": 182860000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -24836,8 +24836,8 @@
         "weight_after": 5.1,
         "weight_change": 0.52,
         "shares_change": 30000.0,
-        "close_price": 5100.0,
-        "amount_change": 153000000.0
+        "close_price": 4720.0,
+        "amount_change": 141600000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -24849,8 +24849,8 @@
         "weight_after": 1.67,
         "weight_change": 0.62,
         "shares_change": 4000.0,
-        "close_price": 5100.0,
-        "amount_change": 20400000.0
+        "close_price": 4720.0,
+        "amount_change": 18880000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -24862,8 +24862,8 @@
         "weight_after": 4.22,
         "weight_change": 0.66,
         "shares_change": 27000.0,
-        "close_price": 5100.0,
-        "amount_change": 137700000.0
+        "close_price": 4720.0,
+        "amount_change": 127440000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -25007,8 +25007,8 @@
         "weight_after": 0.0,
         "weight_change": -0.53,
         "shares_change": -419000.0,
-        "close_price": 1435.0,
-        "amount_change": -601265000.0
+        "close_price": 1295.0,
+        "amount_change": -542605000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25020,8 +25020,8 @@
         "weight_after": 1.96,
         "weight_change": 0.41,
         "shares_change": 87000.0,
-        "close_price": 1435.0,
-        "amount_change": 124845000.0
+        "close_price": 1295.0,
+        "amount_change": 112665000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25033,8 +25033,8 @@
         "weight_after": 0.25,
         "weight_change": -0.73,
         "shares_change": -280000.0,
-        "close_price": 1435.0,
-        "amount_change": -401800000.0
+        "close_price": 1295.0,
+        "amount_change": -362600000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -25583,8 +25583,8 @@
         "weight_after": 1.44,
         "weight_change": -0.27,
         "shares_change": -210000.0,
-        "close_price": 614.0,
-        "amount_change": -128940000.0
+        "close_price": 553.0,
+        "amount_change": -116130000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25596,8 +25596,8 @@
         "weight_after": 2.6,
         "weight_change": -2.01,
         "shares_change": -500000.0,
-        "close_price": 614.0,
-        "amount_change": -307000000.0
+        "close_price": 553.0,
+        "amount_change": -276500000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25609,8 +25609,8 @@
         "weight_after": 1.81,
         "weight_change": -0.65,
         "shares_change": -60000.0,
-        "close_price": 614.0,
-        "amount_change": -36840000.0
+        "close_price": 553.0,
+        "amount_change": -33180000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -25962,8 +25962,8 @@
         "weight_after": 1.71,
         "weight_change": 0.52,
         "shares_change": 212000.0,
-        "close_price": 88.1,
-        "amount_change": 18677200.0
+        "close_price": 83.4,
+        "amount_change": 17680800.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25975,8 +25975,8 @@
         "weight_after": 3.07,
         "weight_change": -0.52,
         "shares_change": -1735000.0,
-        "close_price": 88.1,
-        "amount_change": -152853500.0
+        "close_price": 83.4,
+        "amount_change": -144699000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -25988,8 +25988,8 @@
         "weight_after": 0.41,
         "weight_change": -0.49,
         "shares_change": -204000.0,
-        "close_price": 88.1,
-        "amount_change": -17972400.0
+        "close_price": 83.4,
+        "amount_change": -17013600.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26120,8 +26120,8 @@
         "weight_after": 3.08,
         "weight_change": 2.65,
         "shares_change": 436000.0,
-        "close_price": 213.0,
-        "amount_change": 92868000.0
+        "close_price": 206.0,
+        "amount_change": 89816000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -26133,8 +26133,8 @@
         "weight_after": 0.1,
         "weight_change": -0.11,
         "shares_change": -300000.0,
-        "close_price": 213.0,
-        "amount_change": -63900000.0
+        "close_price": 206.0,
+        "amount_change": -61800000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -26213,8 +26213,8 @@
         "weight_after": 0.73,
         "weight_change": -0.74,
         "shares_change": -367000.0,
-        "close_price": 71.3,
-        "amount_change": -26167100.0
+        "close_price": 70.4,
+        "amount_change": -25836800.0
       },
       {
         "trade_date": "2026-12-03",
@@ -26241,8 +26241,8 @@
         "weight_after": 0.0,
         "weight_change": -0.42,
         "shares_change": -55000.0,
-        "close_price": 268.0,
-        "amount_change": -14740000.0
+        "close_price": 261.5,
+        "amount_change": -14382500.0
       },
       {
         "trade_date": "2026-12-11",
@@ -26254,8 +26254,8 @@
         "weight_after": 0.1,
         "weight_change": -0.12,
         "shares_change": -250000.0,
-        "close_price": 268.0,
-        "amount_change": -67000000.0
+        "close_price": 261.5,
+        "amount_change": -65375000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26412,8 +26412,8 @@
         "weight_after": 0.7,
         "weight_change": 0.7,
         "shares_change": 27000.0,
-        "close_price": 966.0,
-        "amount_change": 26082000.0
+        "close_price": 880.0,
+        "amount_change": 23760000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -26466,8 +26466,8 @@
         "weight_after": 1.38,
         "weight_change": 1.38,
         "shares_change": 1095000.0,
-        "close_price": 43.95,
-        "amount_change": 48125250.0
+        "close_price": 42.7,
+        "amount_change": 46756500.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26546,8 +26546,8 @@
         "weight_after": 1.75,
         "weight_change": 0.56,
         "shares_change": 406000.0,
-        "close_price": 44.4,
-        "amount_change": 18026400.0
+        "close_price": 42.9,
+        "amount_change": 17417400.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26574,8 +26574,8 @@
         "weight_after": 0.0,
         "weight_change": -3.05,
         "shares_change": -1150000.0,
-        "close_price": 95.6,
-        "amount_change": -109940000.0
+        "close_price": 93.1,
+        "amount_change": -107065000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26654,8 +26654,8 @@
         "weight_after": 3.38,
         "weight_change": 0.26,
         "shares_change": 135000.0,
-        "close_price": 62.2,
-        "amount_change": 8397000.0
+        "close_price": 59.4,
+        "amount_change": 8019000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -26747,8 +26747,8 @@
         "weight_after": 2.27,
         "weight_change": 0.52,
         "shares_change": 551000.0,
-        "close_price": 32.1,
-        "amount_change": 17687100.0
+        "close_price": 30.85,
+        "amount_change": 16998350.0
       },
       {
         "trade_date": "2026-12-04",
@@ -26814,8 +26814,8 @@
         "weight_after": 0.44,
         "weight_change": 0.44,
         "shares_change": 104000.0,
-        "close_price": 150.0,
-        "amount_change": 15600000.0
+        "close_price": 145.0,
+        "amount_change": 15080000.0
       }
     ],
     "3044": [
@@ -26829,8 +26829,8 @@
         "weight_after": 0.99,
         "weight_change": 0.99,
         "shares_change": 70000.0,
-        "close_price": 518.0,
-        "amount_change": 36260000.0
+        "close_price": 482.0,
+        "amount_change": 33740000.0
       },
       {
         "trade_date": "2026-12-07",
@@ -27028,8 +27028,8 @@
         "weight_after": 1.79,
         "weight_change": 1.21,
         "shares_change": 227000.0,
-        "close_price": 183.5,
-        "amount_change": 41654500.0
+        "close_price": 178.0,
+        "amount_change": 40406000.0
       }
     ],
     "6206": [
@@ -27043,8 +27043,8 @@
         "weight_after": 0.2,
         "weight_change": -0.46,
         "shares_change": -157000.0,
-        "close_price": 107.0,
-        "amount_change": -16799000.0
+        "close_price": 104.0,
+        "amount_change": -16328000.0
       }
     ],
     "6223": [
@@ -27463,8 +27463,8 @@
         "weight_after": 0.28,
         "weight_change": -0.15,
         "shares_change": -63000.0,
-        "close_price": 83.7,
-        "amount_change": -5273100.0
+        "close_price": 77.5,
+        "amount_change": -4882500.0
       },
       {
         "trade_date": "2026-12-03",
@@ -27517,8 +27517,8 @@
         "weight_after": 0.26,
         "weight_change": 0.26,
         "shares_change": 20000.0,
-        "close_price": 486.5,
-        "amount_change": 9730000.0
+        "close_price": 438.0,
+        "amount_change": 8760000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -27530,8 +27530,8 @@
         "weight_after": 3.52,
         "weight_change": -1.58,
         "shares_change": -1202000.0,
-        "close_price": 486.5,
-        "amount_change": -584773000.0
+        "close_price": 438.0,
+        "amount_change": -526476000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -27636,8 +27636,8 @@
         "weight_after": 0.29,
         "weight_change": -0.72,
         "shares_change": -17000.0,
-        "close_price": 1480.0,
-        "amount_change": -25160000.0
+        "close_price": 1400.0,
+        "amount_change": -23800000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -27649,8 +27649,8 @@
         "weight_after": 2.94,
         "weight_change": 0.11,
         "shares_change": 16000.0,
-        "close_price": 1480.0,
-        "amount_change": 23680000.0
+        "close_price": 1400.0,
+        "amount_change": 22400000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -28028,8 +28028,8 @@
         "weight_after": 0.68,
         "weight_change": -0.71,
         "shares_change": -43000.0,
-        "close_price": 568.0,
-        "amount_change": -24424000.0
+        "close_price": 531.0,
+        "amount_change": -22833000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -28121,8 +28121,8 @@
         "weight_after": 0.83,
         "weight_change": 0.83,
         "shares_change": 84000.0,
-        "close_price": 340.5,
-        "amount_change": 28602000.0
+        "close_price": 337.5,
+        "amount_change": 28350000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -28175,8 +28175,8 @@
         "weight_after": 0.32,
         "weight_change": -0.78,
         "shares_change": -9000.0,
-        "close_price": 3055.0,
-        "amount_change": -27495000.0
+        "close_price": 2750.0,
+        "amount_change": -24750000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -28188,8 +28188,8 @@
         "weight_after": 0.59,
         "weight_change": 0.24,
         "shares_change": 164000.0,
-        "close_price": 3055.0,
-        "amount_change": 501020000.0
+        "close_price": 2750.0,
+        "amount_change": 451000000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -28307,8 +28307,8 @@
         "weight_after": 0.57,
         "weight_change": -0.15,
         "shares_change": -24000.0,
-        "close_price": 210.0,
-        "amount_change": -5040000.0
+        "close_price": 204.0,
+        "amount_change": -4896000.0
       }
     ],
     "8299": [
@@ -28441,8 +28441,8 @@
         "weight_after": 0.76,
         "weight_change": 0.18,
         "shares_change": 50000.0,
-        "close_price": 694.0,
-        "amount_change": 34700000.0
+        "close_price": 643.0,
+        "amount_change": 32150000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -28991,8 +28991,8 @@
         "weight_after": 0.59,
         "weight_change": -1.17,
         "shares_change": -700000.0,
-        "close_price": 315.5,
-        "amount_change": -220850000.0
+        "close_price": 297.0,
+        "amount_change": -207900000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -29058,8 +29058,8 @@
         "weight_after": 0.54,
         "weight_change": 0.53,
         "shares_change": 70000.0,
-        "close_price": 1325.0,
-        "amount_change": 92750000.0
+        "close_price": 1285.0,
+        "amount_change": 89950000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -29071,8 +29071,8 @@
         "weight_after": 1.27,
         "weight_change": 1.27,
         "shares_change": 59000.0,
-        "close_price": 1325.0,
-        "amount_change": 78175000.0
+        "close_price": 1285.0,
+        "amount_change": 75815000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -29084,8 +29084,8 @@
         "weight_after": 1.26,
         "weight_change": 0.2,
         "shares_change": 22000.0,
-        "close_price": 1325.0,
-        "amount_change": 29150000.0
+        "close_price": 1285.0,
+        "amount_change": 28270000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -29177,8 +29177,8 @@
         "weight_after": 0.0,
         "weight_change": -0.61,
         "shares_change": -71000.0,
-        "close_price": 1560.0,
-        "amount_change": -110760000.0
+        "close_price": 1405.0,
+        "amount_change": -99755000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -29426,8 +29426,8 @@
         "weight_after": 3.39,
         "weight_change": 0.25,
         "shares_change": 150000.0,
-        "close_price": 6570.0,
-        "amount_change": 985500000.0
+        "close_price": 5915.0,
+        "amount_change": 887250000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -29727,8 +29727,8 @@
         "weight_after": 3.87,
         "weight_change": 0.26,
         "shares_change": 1383000.0,
-        "close_price": 536.0,
-        "amount_change": 741288000.0
+        "close_price": 490.0,
+        "amount_change": 677670000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -29740,8 +29740,8 @@
         "weight_after": 1.38,
         "weight_change": -0.55,
         "shares_change": -48000.0,
-        "close_price": 536.0,
-        "amount_change": -25728000.0
+        "close_price": 490.0,
+        "amount_change": -23520000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -30275,8 +30275,8 @@
         "weight_after": 0.8,
         "weight_change": 0.16,
         "shares_change": 103000.0,
-        "close_price": 3525.0,
-        "amount_change": 363075000.0
+        "close_price": 3175.0,
+        "amount_change": 327025000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30288,8 +30288,8 @@
         "weight_after": 2.34,
         "weight_change": 0.23,
         "shares_change": 4000.0,
-        "close_price": 3525.0,
-        "amount_change": 14100000.0
+        "close_price": 3175.0,
+        "amount_change": 12700000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -30472,8 +30472,8 @@
         "weight_after": 3.83,
         "weight_change": 0.48,
         "shares_change": 58000.0,
-        "close_price": 1685.0,
-        "amount_change": 97730000.0
+        "close_price": 1535.0,
+        "amount_change": 89030000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30485,8 +30485,8 @@
         "weight_after": 3.29,
         "weight_change": 0.35,
         "shares_change": 3000.0,
-        "close_price": 1685.0,
-        "amount_change": 5055000.0
+        "close_price": 1535.0,
+        "amount_change": 4605000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30498,8 +30498,8 @@
         "weight_after": 2.58,
         "weight_change": -0.37,
         "shares_change": -49000.0,
-        "close_price": 1685.0,
-        "amount_change": -82565000.0
+        "close_price": 1535.0,
+        "amount_change": -75215000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30511,8 +30511,8 @@
         "weight_after": 3.6,
         "weight_change": 0.19,
         "shares_change": 50000.0,
-        "close_price": 1685.0,
-        "amount_change": 84250000.0
+        "close_price": 1535.0,
+        "amount_change": 76750000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30524,8 +30524,8 @@
         "weight_after": 2.63,
         "weight_change": 0.61,
         "shares_change": 9000.0,
-        "close_price": 1685.0,
-        "amount_change": 15165000.0
+        "close_price": 1535.0,
+        "amount_change": 13815000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -30851,8 +30851,8 @@
         "weight_after": 6.82,
         "weight_change": 0.45,
         "shares_change": 11000.0,
-        "close_price": 3795.0,
-        "amount_change": 41745000.0
+        "close_price": 3485.0,
+        "amount_change": 38335000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -30864,8 +30864,8 @@
         "weight_after": 8.24,
         "weight_change": -0.18,
         "shares_change": -339000.0,
-        "close_price": 3795.0,
-        "amount_change": -1286505000.0
+        "close_price": 3485.0,
+        "amount_change": -1181415000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -32072,8 +32072,8 @@
         "weight_after": 1.54,
         "weight_change": 0.49,
         "shares_change": 55000.0,
-        "close_price": 619.0,
-        "amount_change": 34045000.0
+        "close_price": 558.0,
+        "amount_change": 30690000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -32152,8 +32152,8 @@
         "weight_after": 0.0,
         "weight_change": -1.49,
         "shares_change": -200000.0,
-        "close_price": 475.0,
-        "amount_change": -95000000.0
+        "close_price": 427.5,
+        "amount_change": -85500000.0
       },
       {
         "trade_date": "2026-12-11",
@@ -32165,8 +32165,8 @@
         "weight_after": 1.53,
         "weight_change": 0.12,
         "shares_change": 113000.0,
-        "close_price": 475.0,
-        "amount_change": 53675000.0
+        "close_price": 427.5,
+        "amount_change": 48307500.0
       },
       {
         "trade_date": "2026-12-09",
@@ -32535,8 +32535,8 @@
         "weight_after": 1.19,
         "weight_change": 0.5,
         "shares_change": 1201000.0,
-        "close_price": 135.0,
-        "amount_change": 162135000.0
+        "close_price": 128.5,
+        "amount_change": 154328500.0
       },
       {
         "trade_date": "2026-12-09",
@@ -32576,8 +32576,8 @@
         "weight_after": 0.78,
         "weight_change": 0.23,
         "shares_change": 300000.0,
-        "close_price": 290.5,
-        "amount_change": 87150000.0
+        "close_price": 261.5,
+        "amount_change": 78450000.0
       }
     ],
     "1301": [
@@ -32591,8 +32591,8 @@
         "weight_after": 0.0,
         "weight_change": -0.1,
         "shares_change": -403000.0,
-        "close_price": 59.7,
-        "amount_change": -24059100.0
+        "close_price": 56.0,
+        "amount_change": -22568000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -32645,8 +32645,8 @@
         "weight_after": 0.0,
         "weight_change": -0.51,
         "shares_change": -2177000.0,
-        "close_price": 58.9,
-        "amount_change": -128225300.0
+        "close_price": 56.1,
+        "amount_change": -122129700.0
       }
     ],
     "1605": [
@@ -32660,8 +32660,8 @@
         "weight_after": 0.99,
         "weight_change": -0.8,
         "shares_change": -7160000.0,
-        "close_price": 29.1,
-        "amount_change": -208356000.0
+        "close_price": 27.8,
+        "amount_change": -199048000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -32701,8 +32701,8 @@
         "weight_after": 1.06,
         "weight_change": 1.06,
         "shares_change": 4142000.0,
-        "close_price": 64.6,
-        "amount_change": 267573200.0
+        "close_price": 59.9,
+        "amount_change": 248105800.0
       },
       {
         "trade_date": "2026-12-04",
@@ -32742,8 +32742,8 @@
         "weight_after": 2.36,
         "weight_change": -0.27,
         "shares_change": -168000.0,
-        "close_price": 367.5,
-        "amount_change": -61740000.0
+        "close_price": 331.0,
+        "amount_change": -55608000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -32835,8 +32835,8 @@
         "weight_after": 1.48,
         "weight_change": 0.29,
         "shares_change": 701000.0,
-        "close_price": 109.0,
-        "amount_change": 76409000.0
+        "close_price": 101.0,
+        "amount_change": 70801000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -32928,8 +32928,8 @@
         "weight_after": 0.5,
         "weight_change": -0.87,
         "shares_change": -3793000.0,
-        "close_price": 57.3,
-        "amount_change": -217338900.0
+        "close_price": 55.2,
+        "amount_change": -209373600.0
       },
       {
         "trade_date": "2026-12-03",
@@ -32969,8 +32969,8 @@
         "weight_after": 0.49,
         "weight_change": -0.77,
         "shares_change": -9929000.0,
-        "close_price": 21.25,
-        "amount_change": -210991250.0
+        "close_price": 20.65,
+        "amount_change": -205033850.0
       },
       {
         "trade_date": "2026-12-04",
@@ -33298,8 +33298,8 @@
         "weight_after": 1.84,
         "weight_change": 1.84,
         "shares_change": 5380000.0,
-        "close_price": 81.2,
-        "amount_change": 436856000.0
+        "close_price": 79.8,
+        "amount_change": 429324000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -33378,8 +33378,8 @@
         "weight_after": 2.66,
         "weight_change": -0.35,
         "shares_change": -57000.0,
-        "close_price": 997.0,
-        "amount_change": -56829000.0
+        "close_price": 898.0,
+        "amount_change": -51186000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -33523,8 +33523,8 @@
         "weight_after": 1.21,
         "weight_change": 0.26,
         "shares_change": 27000.0,
-        "close_price": 1300.0,
-        "amount_change": 35100000.0
+        "close_price": 1245.0,
+        "amount_change": 33615000.0
       },
       {
         "trade_date": "2026-11-24",
@@ -33551,8 +33551,8 @@
         "weight_after": 0.28,
         "weight_change": -1.95,
         "shares_change": -1050000.0,
-        "close_price": 1045.0,
-        "amount_change": -1097250000.0
+        "close_price": 955.0,
+        "amount_change": -1002750000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -33904,8 +33904,8 @@
         "weight_after": 0.1,
         "weight_change": -0.11,
         "shares_change": -400000.0,
-        "close_price": 156.5,
-        "amount_change": -62600000.0
+        "close_price": 149.0,
+        "amount_change": -59600000.0
       },
       {
         "trade_date": "2026-12-04",
@@ -34127,8 +34127,8 @@
         "weight_after": 0.27,
         "weight_change": -1.25,
         "shares_change": -1950000.0,
-        "close_price": 344.0,
-        "amount_change": -670800000.0
+        "close_price": 310.0,
+        "amount_change": -604500000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -34324,8 +34324,8 @@
         "weight_after": 0.51,
         "weight_change": -0.21,
         "shares_change": -200000.0,
-        "close_price": 453.5,
-        "amount_change": -90700000.0
+        "close_price": 410.0,
+        "amount_change": -82000000.0
       },
       {
         "trade_date": "2026-12-03",
@@ -34378,8 +34378,8 @@
         "weight_after": 1.02,
         "weight_change": 0.29,
         "shares_change": 60000.0,
-        "close_price": 180.0,
-        "amount_change": 10800000.0
+        "close_price": 163.5,
+        "amount_change": 9810000.0
       },
       {
         "trade_date": "2026-12-09",
@@ -34510,8 +34510,8 @@
         "weight_after": 1.76,
         "weight_change": 0.23,
         "shares_change": 29000.0,
-        "close_price": 216.5,
-        "amount_change": 6278500.0
+        "close_price": 198.5,
+        "amount_change": 5756500.0
       },
       {
         "trade_date": "2026-12-09",
@@ -34603,8 +34603,8 @@
         "weight_after": 0.18,
         "weight_change": 0.18,
         "shares_change": 37000.0,
-        "close_price": 226.0,
-        "amount_change": 8362000.0
+        "close_price": 203.5,
+        "amount_change": 7529500.0
       },
       {
         "trade_date": "2026-12-04",
@@ -34683,8 +34683,8 @@
         "weight_after": 1.03,
         "weight_change": -1.1,
         "shares_change": -362000.0,
-        "close_price": 142.5,
-        "amount_change": -51585000.0
+        "close_price": 129.0,
+        "amount_change": -46698000.0
       }
     ],
     "3491": [
@@ -34895,8 +34895,8 @@
         "weight_after": 0.62,
         "weight_change": -0.55,
         "shares_change": -510000.0,
-        "close_price": 50.9,
-        "amount_change": -25959000.0
+        "close_price": 47.25,
+        "amount_change": -24097500.0
       },
       {
         "trade_date": "2026-12-09",

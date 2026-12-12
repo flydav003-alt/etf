@@ -372,8 +372,8 @@
     "volume": 388939820.0,
     "chg_amt": -4.949999999999989,
     "chg_pct": -5.43,
-    "nav": 86.05,
-    "premium_pct": 0.12,
+    "nav": 0,
+    "premium_pct": -5.43,
     "aum_billion": 24284.02,
     "is_benchmark": true
   },
