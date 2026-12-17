@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-16",
-  "display_date": "2026-12-16",
+  "date": "2026-12-17",
+  "display_date": "2026-12-17",
   "is_fallback": false,
   "etf_count": 26,
-  "total_holdings": 1216,
+  "total_holdings": 1196,
   "has_changes": true,
-  "change_count": 160,
-  "updated_at": "2026-12-16 18:39:38",
+  "change_count": 96,
+  "updated_at": "2026-12-17 14:56:45",
   "source": "Pocket.tw M722 API",
   "active_etfs": [
     {
