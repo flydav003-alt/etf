@@ -1,310 +1,122 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "by_etf_stock": {
-    "00400A": {
-      "3443": {
-        "buy": 3,
-        "sell": 0
-      },
-      "6121": {
-        "buy": 2,
-        "sell": 0
-      }
-    },
     "00401A": {
       "3005": {
-        "buy": 2,
+        "buy": 3,
         "sell": 0
-      },
-      "6187": {
-        "buy": 0,
-        "sell": 3
       }
     },
     "00403A": {
-      "1303": {
-        "buy": 2,
-        "sell": 0
-      },
-      "2330": {
-        "buy": 0,
-        "sell": 2
-      },
-      "2881": {
+      "2345": {
         "buy": 2,
         "sell": 0
       },
       "3036": {
-        "buy": 4,
+        "buy": 5,
         "sell": 0
       },
-      "3653": {
-        "buy": 4,
-        "sell": 0
-      }
-    },
-    "00405A": {
-      "2368": {
-        "buy": 0,
-        "sell": 2
-      }
-    },
-    "00406A": {
-      "3017": {
+      "6669": {
         "buy": 2,
-        "sell": 0
-      },
-      "6805": {
-        "buy": 3,
         "sell": 0
       }
     },
     "00408A": {
-      "1303": {
-        "buy": 0,
-        "sell": 4
-      },
-      "3661": {
-        "buy": 2,
-        "sell": 0
-      },
-      "6285": {
-        "buy": 2,
-        "sell": 0
-      }
-    },
-    "00416A": {
-      "6213": {
-        "buy": 0,
-        "sell": 2
-      }
-    },
-    "00418A": {
-      "1303": {
-        "buy": 0,
-        "sell": 2
-      },
       "6669": {
         "buy": 2,
         "sell": 0
       }
     },
     "00981A": {
-      "3231": {
-        "buy": 0,
-        "sell": 2
+      "3533": {
+        "buy": 2,
+        "sell": 0
       },
       "6669": {
-        "buy": 2,
-        "sell": 0
-      }
-    },
-    "00982A": {
-      "2451": {
-        "buy": 2,
-        "sell": 0
-      },
-      "2467": {
-        "buy": 2,
-        "sell": 0
-      },
-      "6531": {
-        "buy": 0,
-        "sell": 5
-      }
-    },
-    "00987A": {
-      "9933": {
-        "buy": 2,
+        "buy": 3,
         "sell": 0
       }
     },
     "00991A": {
       "2313": {
+        "buy": 3,
+        "sell": 0
+      }
+    },
+    "00994A": {
+      "6669": {
         "buy": 2,
         "sell": 0
       }
     },
-    "00992A": {
-      "2308": {
-        "buy": 0,
-        "sell": 3
-      },
-      "2368": {
-        "buy": 0,
-        "sell": 3
+    "00995A": {
+      "1519": {
+        "buy": 2,
+        "sell": 0
       }
     },
     "00996A": {
-      "2313": {
-        "buy": 4,
-        "sell": 0
-      },
-      "2368": {
-        "buy": 0,
-        "sell": 2
-      },
-      "3189": {
-        "buy": 0,
-        "sell": 2
-      },
       "3491": {
-        "buy": 6,
+        "buy": 7,
         "sell": 0
       },
       "3661": {
-        "buy": 2,
+        "buy": 3,
         "sell": 0
       }
     }
   },
   "by_stock": {
-    "3443": {
+    "3005": {
       "max_buy": 3,
       "max_sell": 0,
       "etf_count_buy": 1,
       "etf_count_sell": 0
     },
-    "6121": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "3005": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "6187": {
-      "max_buy": 0,
-      "max_sell": 3,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
-    },
-    "1303": {
-      "max_buy": 2,
-      "max_sell": 4,
-      "etf_count_buy": 1,
-      "etf_count_sell": 2
-    },
-    "2330": {
-      "max_buy": 0,
-      "max_sell": 2,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
-    },
-    "2881": {
+    "2345": {
       "max_buy": 2,
       "max_sell": 0,
       "etf_count_buy": 1,
       "etf_count_sell": 0
     },
     "3036": {
-      "max_buy": 4,
+      "max_buy": 5,
       "max_sell": 0,
       "etf_count_buy": 1,
       "etf_count_sell": 0
-    },
-    "3653": {
-      "max_buy": 4,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "2368": {
-      "max_buy": 0,
-      "max_sell": 3,
-      "etf_count_buy": 0,
-      "etf_count_sell": 3
-    },
-    "3017": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "6805": {
-      "max_buy": 3,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "3661": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 2,
-      "etf_count_sell": 0
-    },
-    "6285": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "6213": {
-      "max_buy": 0,
-      "max_sell": 2,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
     },
     "6669": {
-      "max_buy": 2,
+      "max_buy": 3,
       "max_sell": 0,
-      "etf_count_buy": 2,
+      "etf_count_buy": 4,
       "etf_count_sell": 0
     },
-    "3231": {
-      "max_buy": 0,
-      "max_sell": 2,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
-    },
-    "2451": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "2467": {
-      "max_buy": 2,
-      "max_sell": 0,
-      "etf_count_buy": 1,
-      "etf_count_sell": 0
-    },
-    "6531": {
-      "max_buy": 0,
-      "max_sell": 5,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
-    },
-    "9933": {
+    "3533": {
       "max_buy": 2,
       "max_sell": 0,
       "etf_count_buy": 1,
       "etf_count_sell": 0
     },
     "2313": {
-      "max_buy": 4,
+      "max_buy": 3,
       "max_sell": 0,
-      "etf_count_buy": 2,
+      "etf_count_buy": 1,
       "etf_count_sell": 0
     },
-    "2308": {
-      "max_buy": 0,
-      "max_sell": 3,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
-    },
-    "3189": {
-      "max_buy": 0,
-      "max_sell": 2,
-      "etf_count_buy": 0,
-      "etf_count_sell": 1
+    "1519": {
+      "max_buy": 2,
+      "max_sell": 0,
+      "etf_count_buy": 1,
+      "etf_count_sell": 0
     },
     "3491": {
-      "max_buy": 6,
+      "max_buy": 7,
+      "max_sell": 0,
+      "etf_count_buy": 1,
+      "etf_count_sell": 0
+    },
+    "3661": {
+      "max_buy": 3,
       "max_sell": 0,
       "etf_count_buy": 1,
       "etf_count_sell": 0
