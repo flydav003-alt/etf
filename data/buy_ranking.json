@@ -9,6 +9,15 @@
     ]
   },
   {
+    "stock_code": "2316",
+    "stock_name": "楠梓電",
+    "etf_count": 1,
+    "value": 189800000.0,
+    "etf_list": [
+      "00982A"
+    ]
+  },
+  {
     "stock_code": "2345",
     "stock_name": "智邦科技",
     "etf_count": 1,
@@ -54,6 +63,16 @@
     ]
   },
   {
+    "stock_code": "3529",
+    "stock_name": "力旺電子",
+    "etf_count": 2,
+    "value": 113550000.0,
+    "etf_list": [
+      "00418A",
+      "00991A"
+    ]
+  },
+  {
     "stock_code": "3661",
     "stock_name": "世芯電子",
     "etf_count": 1,
@@ -63,12 +82,57 @@
     ]
   },
   {
-    "stock_code": "3529",
-    "stock_name": "力旺電子",
+    "stock_code": "2313",
+    "stock_name": "華通",
     "etf_count": 1,
-    "value": 75700000.0,
+    "value": 90500000.0,
     "etf_list": [
-      "00991A"
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "2881",
+    "stock_name": "富邦金",
+    "etf_count": 1,
+    "value": 89600000.0,
+    "etf_list": [
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "2379",
+    "stock_name": "瑞昱",
+    "etf_count": 1,
+    "value": 85000000.0,
+    "etf_list": [
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "2891",
+    "stock_name": "中信金",
+    "etf_count": 1,
+    "value": 82650000.0,
+    "etf_list": [
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "3533",
+    "stock_name": "嘉澤",
+    "etf_count": 1,
+    "value": 81675000.0,
+    "etf_list": [
+      "00403A"
+    ]
+  },
+  {
+    "stock_code": "2395",
+    "stock_name": "研華股份",
+    "etf_count": 1,
+    "value": 75256000.0,
+    "etf_list": [
+      "00418A"
     ]
   },
   {
@@ -78,6 +142,15 @@
     "value": 64020000.0,
     "etf_list": [
       "00985A"
+    ]
+  },
+  {
+    "stock_code": "6231",
+    "stock_name": "系微",
+    "etf_count": 1,
+    "value": 51015000.0,
+    "etf_list": [
+      "00416A"
     ]
   },
   {
@@ -105,24 +178,6 @@
     "value": 34276000.0,
     "etf_list": [
       "00995A"
-    ]
-  },
-  {
-    "stock_code": "6805",
-    "stock_name": "富世達股份有限公司",
-    "etf_count": 1,
-    "value": 12300000.0,
-    "etf_list": [
-      "00406A"
-    ]
-  },
-  {
-    "stock_code": "2368",
-    "stock_name": "金像電子",
-    "etf_count": 1,
-    "value": 1292000.0,
-    "etf_list": [
-      "00406A"
     ]
   }
 ]
