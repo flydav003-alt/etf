@@ -146,39 +146,39 @@
     ]
   },
   {
-    "stock_code": "1560",
-    "stock_name": "中國砂輪企業",
+    "stock_code": "2382",
+    "stock_name": "廣達電腦",
     "etf_count": 1,
-    "value": 19448000.0,
+    "value": 32134500.0,
     "etf_list": [
-      "00401A"
+      "00995A"
     ]
   },
   {
-    "stock_code": "3491",
-    "stock_name": "昇達科技",
+    "stock_code": "1216",
+    "stock_name": "統一企業",
     "etf_count": 1,
-    "value": 18600000.0,
+    "value": 31570000.0,
     "etf_list": [
-      "00996A"
+      "00995A"
     ]
   },
   {
-    "stock_code": "2049",
-    "stock_name": "上銀科技",
+    "stock_code": "2308",
+    "stock_name": "台達電子工業",
     "etf_count": 1,
-    "value": 18571000.0,
+    "value": 23760000.0,
     "etf_list": [
-      "00996A"
+      "00995A"
     ]
   },
   {
-    "stock_code": "3529",
-    "stock_name": "力旺電子",
+    "stock_code": "2059",
+    "stock_name": "川湖科技",
     "etf_count": 1,
-    "value": 18350000.0,
+    "value": 20880000.0,
     "etf_list": [
-      "00996A"
+      "00995A"
     ]
   }
 ]

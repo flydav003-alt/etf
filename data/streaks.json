@@ -52,6 +52,16 @@
         "buy": 0,
         "sell": 2
       }
+    },
+    "00995A": {
+      "2357": {
+        "buy": 2,
+        "sell": 0
+      },
+      "6223": {
+        "buy": 0,
+        "sell": 2
+      }
     }
   },
   "by_stock": {
@@ -110,6 +120,18 @@
       "etf_count_sell": 1
     },
     "3017": {
+      "max_buy": 0,
+      "max_sell": 2,
+      "etf_count_buy": 0,
+      "etf_count_sell": 1
+    },
+    "2357": {
+      "max_buy": 2,
+      "max_sell": 0,
+      "etf_count_buy": 1,
+      "etf_count_sell": 0
+    },
+    "6223": {
       "max_buy": 0,
       "max_sell": 2,
       "etf_count_buy": 0,
