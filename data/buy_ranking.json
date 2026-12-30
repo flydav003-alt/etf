@@ -45,21 +45,22 @@
     ]
   },
   {
+    "stock_code": "6488",
+    "stock_name": "環球晶圓",
+    "etf_count": 2,
+    "value": 240391000.0,
+    "etf_list": [
+      "00985A",
+      "00995A"
+    ]
+  },
+  {
     "stock_code": "3533",
     "stock_name": "嘉澤端子工業",
     "etf_count": 1,
     "value": 237695000.0,
     "etf_list": [
       "00406A"
-    ]
-  },
-  {
-    "stock_code": "6488",
-    "stock_name": "環球晶圓",
-    "etf_count": 1,
-    "value": 208658000.0,
-    "etf_list": [
-      "00985A"
     ]
   },
   {
@@ -129,6 +130,15 @@
     ]
   },
   {
+    "stock_code": "3227",
+    "stock_name": "原相",
+    "etf_count": 1,
+    "value": 81400000.0,
+    "etf_list": [
+      "00416A"
+    ]
+  },
+  {
     "stock_code": "1605",
     "stock_name": "華新麗華",
     "etf_count": 1,
@@ -151,7 +161,7 @@
     "stock_code": "5904",
     "stock_name": "寶雅*",
     "etf_count": 1,
-    "value": 61300000.0,
+    "value": 61700000.0,
     "etf_list": [
       "00993A"
     ]
@@ -173,15 +183,6 @@
     "value": 55326900.0,
     "etf_list": [
       "00985A"
-    ]
-  },
-  {
-    "stock_code": "5434",
-    "stock_name": "崇越",
-    "etf_count": 1,
-    "value": 53440000.0,
-    "etf_list": [
-      "00400A"
     ]
   }
 ]
